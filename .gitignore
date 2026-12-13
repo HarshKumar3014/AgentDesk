@@ -1,0 +1,22 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+node_modules/
+.vite/
+backend/data/
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
+
+# local env / tooling
+venv/
+.venv/
+.claude/
+claude-code-prompt.md
+chroma_data/
